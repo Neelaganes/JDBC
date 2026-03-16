@@ -1,0 +1,24 @@
+JAVA : https://www.oracle.com/java/technologies/javase/jdk23-archive-downloads.html
+
+	[TEST IN CMDPRMT: java -version]
+
+XAMPP:  https://www.apachefriends.org/download.html
+	
+	[START APACHI AND MYSQL SERVERS]
+
+MY-SQL DB: http://localhost/phpmyadmin/
+
+	[OPEN ONLY AFTER XAMPP SERVERS RUNNING SUCCESS]
+
+
+MY-SQL DRIVERS:  https://dev.mysql.com/downloads/connector/j/  
+		[select platform independent AND "ZIP" FILE]
+
+
+COMPILE: javac Main.java
+
+		[CLASSPATH IS OPTIONAL]->[-cp ".;mysql-connector-j-9.6.0.jar" IS CLASSPATH]
+
+Execute: java -cp ".;mysql-connector-j-9.6.0.jar" Main
+
+		[CLASSPATH IS MANDATORY]

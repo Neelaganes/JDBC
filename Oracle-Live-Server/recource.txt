@@ -1,0 +1,23 @@
+JAVA : https://www.oracle.com/java/technologies/javase/jdk23-archive-downloads.html
+
+	[TEST IN CMDPRMT: java -version]
+
+ORACLE:  https://freesql.com
+	
+	[LOGIN AND CHECK FOR DATABASE CONNECTION]
+
+DATABASE: [OPENS ON ORACLE LOGIN SUCCESS]
+
+
+ORACLE JDBC DRIVERS:  https://www.oracle.com/database/technologies/appdev/jdbc-downloads.html
+
+		[UPDATED VERSION PREFERED]
+
+
+COMPILE: javac Main.java
+
+		[CLASSPATH IS OPTIONAL]->[-cp ".;ojdbc17.jar" IS CLASSPATH]
+
+Execute: java -cp ".;ojdbc17.jar" Main
+
+		[CLASSPATH IS MANDATORY]
